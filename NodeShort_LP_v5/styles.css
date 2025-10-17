@@ -1,0 +1,6 @@
+
+
+:root{ --rail: 880px; } @media (max-width:900px){ :root{ --rail: 92vw; } }
+.synopsis, .notice.pre-cta .notice-inner{ max-width: var(--rail); margin: 0 auto; }
+.notice.pre-cta .notice-inner{ text-align:left; }
+
